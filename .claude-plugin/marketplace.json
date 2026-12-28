@@ -1,0 +1,13 @@
+{
+  "name": "kr-legal",
+  "owner": {
+    "name": "Максатбек Жорокулов"
+  },
+  "plugins": [
+    {
+      "name": "kr-legal-documents",
+      "source": "."
+    }
+  ],
+  "description": "Скил для юридических документов Кыргызской Республики"
+}
